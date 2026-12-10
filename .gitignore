@@ -1,13 +1,6 @@
-# Compiled files
 *.class
 out/
-
-# Local database
 *.db
-
-# SQLite driver (download it as described in the README)
 lib/*.jar
-
-# macOS / VS Code
 .DS_Store
 .vscode/
